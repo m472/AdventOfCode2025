@@ -28,6 +28,7 @@
 
           # julia
           pkgs.julia
+          pkgs.zig
 
           # uiua
           pkgs.uiua

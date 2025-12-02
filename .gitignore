@@ -1,1 +1,5 @@
 .direnv/
+*.hi
+*.o
+*/haskell/main
+*/input.txt
